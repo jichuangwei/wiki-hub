@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>资讯干货｜2026.12.14–12.20</title>
+<style>
+  body{margin:0;padding:0;background:#fafafa;color:#171b24;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;-webkit-text-size-adjust:100%;}
+  table{border-collapse:collapse;border-spacing:0;}
+  img{border:0;display:block;max-width:100%;height:auto;}
+  .image-slot img{max-width:100%!important;}
+  a{color:#3662f4;text-decoration:underline;}
+  @media only screen and (max-width:640px){.pad{padding-left:12px!important;padding-right:12px!important}.story{padding:8px 0 16px!important}.focus-content{padding:12px!important}.summary-content{padding:16px!important}.hero-title{font-size:27px!important;line-height:1.25!important}}
+  @media only screen and (max-width:480px){.image-slot{display:block!important;width:100%!important;min-width:0!important;margin:0!important}.image-slot>div{padding:0 0 8px!important}.image-slot img{margin:0!important}}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#fafafa;" class="mail-bg">
+
+<div style="display:none;font-size:1px;color:#fafafa;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;">第51周：模型效率、实时桌面 Agent、图式工作流与前端工程治理</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;background-color:#fafafa;" class="mail-bg">
+<tr><td align="center" style="padding:0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:1000px;">
+<tr><td class="pad" style="padding:20px 12px 14px;">
+<h1 class="hero-title mail-ink" style="margin:0;font-size:42px;line-height:1.2;text-align:center;font-weight:750;color:#171b24;">资讯干货</h1>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin-top:12px;"><tr>
+<td width="64" style="width:64px;padding:0;"></td>
+<td align="center" style="padding:0;"><div style="font-size:14px;line-height:22px;font-weight:400;text-align:center;font-family:Consolas,monospace;color:#171b24;" class="mail-ink">第 51 周&nbsp;&nbsp;/&nbsp;&nbsp;2026.12.14–12.20</div></td>
+<td width="64" align="right" style="width:64px;padding:0;white-space:nowrap;"><a data-email-only="web-link" href="https://jichuangwei.github.io/wiki-hub/news/2026-week-51/" target="_blank" rel="noopener" aria-label="在 Wiki Hub 阅读本期周报" style="font-size:12px;line-height:22px;font-weight:400;color:#79899f;text-decoration:none;white-space:nowrap;">网页版 ↗</a></td>
+</tr></table>
+</td></tr>
+<tr><td class="focus-wrap" style="padding:0 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="mail-focus focus-panel" style="width:100%;background:#eef4ff;border-left:3px solid #79a7ff;border-radius:6px;">
+<tr><td class="focus-content mail-focus" style="padding:12px 14px;font-size:14px;line-height:22px;color:#19345f;">
+<strong style="font-weight:700;">本期聚焦</strong>
+<ul style="margin:8px 0 0;padding-left:20px;">
+<li style="padding:0 0 4px;">DeepSeek Flash 更新与 Mistral 5 预览使低成本 Agent 和开放权重模型的选择进一步扩展。</li>
+<li style="padding:0 0 4px;">桌面操作、应用发布与图式 Agent 编排缩短从原型到执行的路径，同时提高权限和结果验证的重要性。</li>
+<li style="padding:0;">容器配置检查、构建缓存和跨组织安全协作将 AI 开发的关注点延伸到工程交付质量。</li>
+</ul>
+</td></tr></table>
+</td></tr>
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">01&nbsp;·&nbsp;AI/大模型</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">DeepSeek-V4.1-Flash-1214 更新：加强长程任务与并行工具调用</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-14</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">模型更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">开源权重</span></div>
+<div style="width:100%;font-size:0;line-height:0;text-align:left;margin:0 0 8px;"><div class="image-slot" style="display:inline-block;vertical-align:top;width:100%;max-width:420px;margin-right:8px;"><div style="padding:0 0 8px;"><a href="https://api-docs.deepseek.com/img/v4.1_261214_benchmark_table_en.png" target="_blank" style="display:block;width:100%;text-decoration:none;"><img src="https://api-docs.deepseek.com/img/v4.1_261214_benchmark_table_en.png" width="420" alt="DeepSeek 官方评测对比表" style="display:block;width:100%;max-width:420px;height:auto;border:0;margin:0;"></a></div></div><div class="image-slot" style="display:inline-block;vertical-align:top;width:100%;max-width:420px;margin-right:8px;"><div style="padding:0 0 8px;"><a href="https://api-docs.deepseek.com/img/v4.1_261214_perf_time_en.png" target="_blank" style="display:block;width:100%;text-decoration:none;"><img src="https://api-docs.deepseek.com/img/v4.1_261214_perf_time_en.png" width="420" alt="DeepSeek 官方性能与任务耗时对比图" style="display:block;width:100%;max-width:420px;height:auto;border:0;margin:0;"></a></div></div></div>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>DeepSeek 更新了 V4.1 Flash 检查点，网页、客户端与 API 同步上线；原有 deepseek-flash 接口和价格不变。新版针对长程任务、工具并行及计算机操作进行了优化，并公开模型权重。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>对 React、RN 项目中多文件检索与独立诊断步骤，值得比较工具调用耗时、实际完成率及输出质量。官方评测使用指定 Agent harness，部分数据来自离线或内部题集，不能直接当作项目实测结果。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://api-docs.deepseek.com/news/news261214/">DeepSeek 发布公告</a> · <a href="https://api-docs.deepseek.com/updates/">补充官方说明</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Mistral 5 Nano 和 Flash 开放权重及 API 预览</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-17</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">模型发布</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">开放权重</span></div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Mistral 与 NVIDIA 合作发布两款混合专家模型的公开预览，支持文本和图像输入、百万 token 上下文以及函数调用。官方 API 的 Nano 输入／输出价格为每百万 token 0.105／0.30 美元，Flash 为 0.21／0.60 美元。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>Nano 适合探索低成本分类、路由与批量审查，Flash 可在较复杂编码任务上与现有模型比较；两者均是预览版本，部署前应核实许可、任务准确率及资源需求。开放权重许可并非无条件 MIT 许可。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview">Mistral API 发布说明</a> · <a href="https://mistral.ai/news/mistral-5/">补充官方说明</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">02&nbsp;·&nbsp;Coding Agent/Agent 产品</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">OpenAI 推出 Skydive 实时桌面操作</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-14</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">产品发布</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">计算机使用</span></div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Skydive 在 ChatGPT 桌面应用内通过语音或文字接受指令，实时观察并操作屏幕，用户可在执行中停止或纠正。12 月 18 日官方补充 Windows 支持。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>交互式 Agent 可辅助复现 UI 问题与跨应用操作，但桌面操作权限较高，且实际速度受系统和任务限制。官方速度比较不代表业务任务整体效率，需在隔离环境验证。</p>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">适用场景：</strong>交互式 UI 走查、开发流程演示、跨应用任务；仅在适用套餐与地区下使用，并在敏感操作前确认。</p>
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://openai.com/index/meet-skydive/">OpenAI 产品公告</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Google AI Studio 扩展应用发布与数据管理能力</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-15</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">产品更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">应用部署</span></div>
+<div style="width:100%;font-size:0;line-height:0;text-align:left;margin:0 0 8px;"><div class="image-slot" style="display:inline-block;vertical-align:top;width:100%;max-width:420px;margin-right:8px;"><div style="padding:0 0 8px;"><a href="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Firestore_Hero.original.png" target="_blank" style="display:block;width:100%;text-decoration:none;"><img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Firestore_Hero.original.png" width="420" alt="Google AI Studio Firestore 数据查看器" style="display:block;width:100%;max-width:420px;height:auto;border:0;margin:0;"></a></div></div><div class="image-slot" style="display:inline-block;vertical-align:top;width:100%;max-width:420px;margin-right:8px;"><div style="padding:0 0 8px;"><a href="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Analytics_Hero_1.original.png" target="_blank" style="display:block;width:100%;text-decoration:none;"><img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Analytics_Hero_1.original.png" width="420" alt="Google AI Studio 发布应用分析面板" style="display:block;width:100%;max-width:420px;height:auto;border:0;margin:0;"></a></div></div></div>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>符合 Starter Tier 条件的用户可发布至多十个 Cloud Run 应用；Build 工作区增加 Firestore 数据查看与编辑功能，并提供面向已发布应用的流量、错误和设备分析。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>原型从构建到线上观察的路径变短。正式项目仍需独立验证数据库权限、日志、费用边界、备份和部署可靠性，不能把生成的应用直接视为生产就绪。</p>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">适用场景：</strong>小型前端原型、带数据库的内部工具和可分享演示，通过真实表单提交验证数据链路。</p>
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://developers.googleblog.com/publish-more-apps-google-ai-studio/">Google Developers Blog</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">03&nbsp;·&nbsp;Agent 开发技术与工程</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Google ADK for Java 2.0 引入图式工作流</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-16</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">SDK 更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">Agent 编排</span></div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Java 版 Agent Development Kit 2.0 支持用图描述工具、函数和模型节点之间的执行关系，提供分支、并行汇聚、受限重试及人工审批机制，延续 MCP 与 A2A 集成。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>比全部交给模型自主决定流程更易固定关键控制点。对于前端调用的 Agent 后端，可以显式区分审批、请求执行与状态恢复，并测试节点失败后是否按预期停止。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/">Google ADK 发布公告</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">OpenAI Agents API 公测增加独立结果评价机制</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-14</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">API 更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">Agent 评测</span></div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Agents API 的会话事件支持设定结果评估标准，让独立评价者检查 Agent 产出；可配置迭代上限，在未达到要求时有限次数地修订。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>适合将代码或文档验收标准前置，但模型评价不能替代确定性测试。代码 Agent 应同时检查类型、测试结果、生成文件和目标状态，并限制重试和成本。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://developers.openai.com/api/docs/changelog">OpenAI API 更新日志（12 月 14 日）</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">04&nbsp;·&nbsp;前端开发与生态</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">ESLint 官方 Dockerfile 插件发布</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-17</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">工具链</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">静态检查</span></div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>ESLint 发布 @eslint/docker，为 Dockerfile 提供语言支持与推荐规则，可检查镜像标签、命令及复制文件等常见配置问题，并通过现有 ESLint 配置接入。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>对前端 SSR、静态站点及 Agent 自动改动 Dockerfile 的项目，可将容器配置检查接入同一 CI。静态语法和规则检查不等于依赖漏洞扫描，应保留镜像安全扫描。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://eslint.org/blog/2026/12/eslint-docker-plugin-announcement/">ESLint 官方公告</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Next.js 16.6 Canary 试验构建缓存和 Turbopack 变更</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-15</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">预发布</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">构建优化</span></div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Next.js 16.6.0-canary.20 的官方发布记录包含开发模式启用 Node.js 编译缓存、不同打包器共享服务器运行时，以及 Turbopack loader 依赖变化后的重新执行调整。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>开发团队可用独立分支测量冷启动、热更新和 loader 依赖变更的正确性；这是 Canary 而非稳定发行版，不建议仅凭发布说明迁移生产版本。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://github.com/vercel/next.js/releases?after=v10.0.4">Next.js 官方发布记录</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">05&nbsp;·&nbsp;AI 产业与开发者生态</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Linux Foundation：Open Secure AI Alliance 成员超过 300 家</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-15</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">开源生态</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">Agent 治理</span></div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Linux Foundation 公告称，Open Secure AI Alliance 已吸引超过 300 个组织，围绕 AI 安全事件共享、工具权限治理、运行时保护和可检验的开放安全工具开展合作。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>Agent 应用的安全边界正从模型扩展到身份、工具权限和运行环境。组织可借鉴事件复盘及权限审计实践；成员数量不能代表具体工具的成熟度或有效性。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://www.linuxfoundation.org/press/open-secure-ai-alliance-reaches-300-members-to-advance-open-ai-security">Linux Foundation 官方公告</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Anthropic 发布 12 月 Economic Index 报告</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-15</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">研究报告</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">产业观察</span></div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Anthropic 将 Claude 使用任务与美国行业经济指标关联分析，报告称 AI 暴露程度较高行业的劳动生产率增速表现更强，但尚未观察到明确的失业或工资影响。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>报告提供团队衡量 AI 产出的背景，不证明 AI 是增速变化的唯一原因。研发团队更应建立自身周期时间、缺陷率与返工率基线，而不是只统计生成代码行数。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://www.anthropic.com/research/economic-index-december-2026-report">Anthropic Economic Index 报告</a></p>
+</td></tr></table>
+</td></tr>
+
+<tr><td class="pad" style="padding:16px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="mail-summary" style="width:100%;border:1px solid #d9dde5;border-radius:4px;border-collapse:separate;border-spacing:0;"><tr><td class="summary-content mail-summary" style="padding:18px 20px;border-radius:4px;">
+<h2 style="margin:0 0 12px;font-size:18px;line-height:26px;font-weight:800;color:#171b24;" class="mail-ink">一句话总结</h2>
+<ul style="margin:0;padding:0;list-style-type:none;font-size:15px;line-height:26px;color:#424a57;"><li style="padding:0;">模型效率与 Agent 操作能力并进，生产价值取决于可验证的执行结果、可靠的工具边界和工程质量。</li></ul>
+</td></tr></table>
+</td></tr>
+<tr><td class="pad" style="padding:16px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="mail-summary" style="width:100%;border:1px solid #d9dde5;border-radius:4px;border-collapse:separate;border-spacing:0;"><tr><td class="summary-content mail-summary" style="padding:18px 20px;border-radius:4px;">
+<h2 style="margin:0 0 12px;font-size:18px;line-height:26px;font-weight:800;color:#171b24;" class="mail-ink">本周动手验证</h2>
+<ul style="margin:0;padding-left:22px;list-style-type:disc;font-size:15px;line-height:26px;color:#424a57;" class="mail-ink">
+<li style="padding:0 0 12px;">选取五个真实多文件 Bug 修复任务，比较 DeepSeek 1214 与当前模型的测试通过率、耗时和 token 消耗，保留失败样例。</li>
+<li style="padding:0 0 12px;">在隔离环境让 Agent 修改简单表单和验证逻辑，以自动化测试、数据最终状态和可回滚性作为验收门槛。</li>
+<li style="padding:0;">在前端镜像测试分支引入 @eslint/docker，记录误报、未固定镜像标签及构建结果，验证不会影响现有 JS lint。</li>
+</ul>
+</td></tr></table>
+</td></tr>
+<tr><td class="pad" style="padding:16px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="mail-summary" style="width:100%;border:1px solid #d9dde5;border-radius:4px;border-collapse:separate;border-spacing:0;"><tr><td class="summary-content mail-summary" style="padding:18px 20px;border-radius:4px;">
+<h2 style="margin:0 0 12px;font-size:18px;line-height:26px;font-weight:800;color:#171b24;" class="mail-ink">团队行动建议</h2>
+<ul style="margin:0;padding-left:22px;list-style-type:disc;font-size:15px;line-height:26px;color:#424a57;" class="mail-ink">
+<li style="padding:0 0 12px;"><strong>模型评估：</strong>建议由开发负责人维护真实场景测试集，预览模型通过质量、延迟和成本门槛再扩大使用。</li>
+<li style="padding:0 0 12px;"><strong>Agent 权限：</strong>建议评估工具白名单、写入审批及操作审计策略，明确不能由模型自行绕过的节点。</li>
+<li style="padding:0;"><strong>质量指标：</strong>建议将缺陷率、返工次数及交付周期纳入 AI 辅助开发评估，避免以生成代码量代替业务质量。</li>
+</ul>
+</td></tr></table>
+</td></tr>
+<tr><td class="pad" style="padding:22px 12px 24px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid #d9dde5;padding-top:15px;font-size:11px;line-height:18px;color:#79818f;" class="mail-subtle mail-border">资讯干货 · 2026.12.14–12.20<br>资料基于本周公开官方发布与研究；评测数据保留厂商或研究来源属性，未实际运行的任务表现不作为已验证结果。</td></tr></table></td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
