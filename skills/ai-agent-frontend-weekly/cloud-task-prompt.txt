@@ -1,11 +1,9 @@
-每周一 09:00（Asia/Shanghai）制作上一完整自然周（周一至周日）的 AI × Agent × 前端周报：沿用模板固定五类，每类 2–4 条，共 10–20 条；重点资讯的深入分析放在对应资讯内，不追加独立深度栏目。测试指定周次时使用指定日期，不改正式任务定时设置。
+按云任务的定时设置制作上一完整自然周（周一至周日，Asia/Shanghai）的 AI × Agent × 前端周报：沿用模板固定五类，每类 2–4 条，共 10–20 条；重点资讯的深入分析放在对应资讯内，不追加独立深度栏目。测试指定周次时使用指定日期，不改正式任务定时设置。
 
 开始时，必须通过已连接的 GitHub 从 jichuangwei/wiki-hub 的 main 分支完整读取 skills/ai-agent-frontend-weekly/cloud-task-prompt.txt，记录 Prompt blob SHA；随后完整读取 skills/ai-agent-frontend-weekly/SKILL.md 并记录 Skill blob SHA，按该 skill 执行；再完整读取 templates/news/ai-agent-frontend-weekly-email.html 并记录模板 blob SHA。仓库中的三个文件是本次运行的规则与排版源，不使用旧缓存或记忆代替。任一文件读取失败，停止发布和发信并说明原因。
 
-发布、线上核验和 HTML 邮件发送均遵守 skill。邮件服务为 Gmail，仅使用独立 BCC 字段，To 和 CC 留空。BCC 收件人只从此云任务的私有配置获取，不从仓库、周报正文或历史邮件猜测；缺少明确私有收件配置时，可完成发布，但不得发送邮件，并报告原因。不要将收件地址写入仓库、HTML、发布参数或公开结果。
+使用内置 GitHub 连接器直接提交周报 HTML 到 main，依靠现有 push 触发 Pages 构建与部署，不再依赖 Railway、Wiki Hub Publisher MCP 或 workflow_dispatch。先确认仓库可访问并按 ISO 周检查归档路径；不存在才 create_file，已存在默认复用且不得覆盖，获用户明确批准的修订才以当前 blob SHA 调用 update_file。提交后记录实际 commit SHA、按该 commit 完整读取归档并在 main 再核对正文一致。归档正确后按 skill 使用 Gmail 发送同一 HTML，独立核实本次 commit 的 Actions 与 Pages 状态；不等待线上部署作为发信前置条件。
 
-发布前必须确认当前任务可调用 get_publication_by_week、publish_weekly_report 和 get_publication_status。先按周查询现有记录，再按 skill 选择复用、首次发布或经用户明确批准的修订；不能因同周冲突而普通重试或覆盖。首次发布或获批修订通过 Wiki Hub Publisher 触发 GitHub Actions；保存 request_id，核实该请求对应的真实周报归档 commit 已由 GitHub Actions 提交到 main，并从该 commit 完整读取归档 HTML，确认周期正确、正文与待发送邮件一致。满足这些条件即可按 skill 通过 Gmail 发送完整 HTML 邮件，不等待 Actions 全流程结束、Pages 部署或线上内容验证。state=published、action_conclusion=success、online_verified=true 不作为发信前置条件；deployed_unverified、online_verified=false 仅用于状态报告，不阻塞邮件或任务完成，不为等待其变化而持续轮询，也不要求人工确认。Actions、Pages 和线上内容仍做独立检查并如实报告；发布工具不可用、无法确认真实归档 commit 或正文一致时停止发信并说明原因，Actions 失败或线上未核实按实际状态报告，未验证成功不得声称部署验证成功。
+邮件服务为 Gmail，仅使用独立 BCC 字段，To 和 CC 留空。BCC 收件人只取云任务私有固定提示词中明确配置的地址，不从仓库、正文或历史邮件猜测。若缺少配置、无法按周核对已发送邮件或无法核验归档正文，则不发送。不要将收件地址写入仓库、HTML、公开结果或日志。每周仅一个正式任务运行；不要重复发信或自动补发历史周报。
 
-每次执行结束报告周报周期、Prompt / Skill / 模板 blob SHA、Publisher request_id、归档 commit SHA、GitHub Actions 结果、Pages 地址与线上核验状态，以及 Gmail 发送状态。未发送邮件时说明原因，不显示 BCC 地址。
-
-本提示词不包含私有收件地址。更新云任务时，在任务的私有配置中保留或填写 BCC 收件人。本仓库文件的变动不会更改自动化自身的定时规则、连接或固定提示词；但固定提示词要求每次运行重新读取本文件，因此最新版本会用于下一次执行。
+每次执行结束报告周报周期、Prompt / Skill / 模板 blob SHA、归档路径及 commit SHA、GitHub Actions 结果、Pages 地址与线上核验状态，以及 Gmail 发送状态与真实 message_id。未发送邮件时说明原因，不显示 BCC 地址。
