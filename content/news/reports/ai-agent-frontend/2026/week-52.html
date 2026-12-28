@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>资讯干货｜2026.12.21–12.27</title>
+<style>
+  body{margin:0;padding:0;background:#fafafa;color:#171b24;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif;-webkit-text-size-adjust:100%;}
+  table{border-collapse:collapse;border-spacing:0;}
+  img{border:0;display:block;max-width:100%;height:auto;}
+  .image-slot img{max-width:100%!important;}
+  a{color:#3662f4;text-decoration:underline;}
+  @media only screen and (max-width:640px){.pad{padding-left:12px!important;padding-right:12px!important}.story{padding:8px 0 16px!important}.focus-content{padding:12px!important}.summary-content{padding:16px!important}.hero-title{font-size:27px!important;line-height:1.25!important}}
+  @media only screen and (max-width:480px){.image-slot{display:block!important;width:100%!important;min-width:0!important;margin:0!important}.image-slot>div{padding:0 0 8px!important}.image-slot img{margin:0!important}}
+</style>
+</head>
+<body style="margin:0;padding:0;background-color:#fafafa;" class="mail-bg">
+
+<div style="display:none;font-size:1px;color:#fafafa;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;">第52周：Claude 5.6、混元开放权重、Coding Agent 工程及前端工具更新</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;background-color:#fafafa;" class="mail-bg">
+<tr><td align="center" style="padding:0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:1000px;">
+<tr><td class="pad" style="padding:20px 12px 14px;">
+<h1 class="hero-title mail-ink" style="margin:0;font-size:42px;line-height:1.2;text-align:center;font-weight:750;color:#171b24;">资讯干货</h1>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin-top:12px;"><tr>
+<td width="64" style="width:64px;padding:0;"></td>
+<td align="center" style="padding:0;"><div style="font-size:14px;line-height:22px;font-weight:400;text-align:center;font-family:Consolas,monospace;color:#171b24;" class="mail-ink">第 52 周&nbsp;&nbsp;/&nbsp;&nbsp;2026.12.21–12.27</div></td>
+<td width="64" align="right" style="width:64px;padding:0;white-space:nowrap;"><a data-email-only="web-link" href="https://jichuangwei.github.io/wiki-hub/news/2026-week-52/" target="_blank" rel="noopener" aria-label="在 Wiki Hub 阅读本期周报" style="font-size:12px;line-height:22px;font-weight:400;color:#79899f;text-decoration:none;white-space:nowrap;">网页版 ↗</a></td>
+</tr></table>
+</td></tr>
+<tr><td class="focus-wrap" style="padding:0 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="mail-focus focus-panel" style="width:100%;background:#eef4ff;border-left:3px solid #79a7ff;border-radius:6px;">
+<tr><td class="focus-content mail-focus" style="padding:12px 14px;font-size:14px;line-height:22px;color:#19345f;">
+<strong style="font-weight:700;">本期聚焦</strong>
+<ul style="margin:8px 0 0;padding-left:20px;">
+<li style="padding:0 0 4px;">Claude 5.6 与混元 Hy4.1 flash 为复杂视觉编码和成本敏感型 Agent 提供新的对照选择。</li>
+<li style="padding:0 0 4px;">Codex、Qwen Code、Hermes 与 Dify 的更新集中在运行控制、插件测试、权限和恢复机制。</li>
+<li style="padding:0;">前端工具补丁与 AI 企业整合提示团队同时关注工程回归和长期数据治理。</li>
+</ul>
+</td></tr></table>
+</td></tr>
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">01&nbsp;·&nbsp;AI/大模型</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Claude Opus 5.6 与 Sonnet 5.6 同步发布</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-21</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">模型发布</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">多模态</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Anthropic 发布两款面向编码、分析和设计的新模型。官方称 Opus 在视觉空间理解、复杂文档和前端可视化方面进步明显，Sonnet 则针对高频工作改善可靠性；两款模型单位 token 价格保持上一代水平。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>同价不代表同任务成本：推理长度、重试和工具调用都会影响账单。官方评测和早期客户反馈只能作为选型线索，建议用现有 React 页面重构、视觉还原和代码审查任务做盲测。部分高风险领域有额外安全限制。</p>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">适用场景：</strong>复杂 UI 实现和疑难排查优先测试 Opus；高频代码审查和日常修复测试 Sonnet。</p>
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?x=1">Anthropic 官方发布</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">腾讯混元开放 Hy4.1 flash 权重</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-24</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">开放权重</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">多模态</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>腾讯在本周公开 Hy4.1 flash 及 INT4 权重。模型卡给出约 220B 总参数、每 token 约 12B 激活参数，支持图文输入与最高 1M token 上下文；提供 vLLM、SGLang 部署指引。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>对国内前端 Agent 与自托管推理有参考价值。总参数与激活参数不能混同，显存和长上下文开销仍需测量；模型采用 Tencent Hy License，商业使用前应检查许可。官方前端与电脑操作评测不是独立验证。</p>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">适用场景：</strong>图文需求转页面、长文档理解及自托管 Agent 的对照评估。</p>
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://huggingface.co/tencent/Hy4.1-flash">腾讯官方模型卡</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">02&nbsp;·&nbsp;Coding Agent/Agent 产品</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Codex CLI 0.180.0 增强非交互执行与长任务进度</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-23</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">版本更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">Coding Agent</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>OpenAI 的 Codex CLI 新版本为 exec 和 review 增加 effort 参数，本地执行可控制输出详细程度、推理摘要及部分工具策略，并支持展示长时间 MCP 任务进度。另修复会话导出和 Linux 沙箱权限相关问题。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>CI 中可以显式固定推理档位和工具策略，降低环境差异造成的结果漂移。自动审批仍受策略约束；升级后应验证沙箱边界、退出码及审查输出格式，不能仅以运行完成判断代码正确。</p>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">适用场景：</strong>自动代码审查、批量问题修复、长时间 MCP 调用。</p>
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://github.com/openai/codex/releases/tag/rust-v0.180.0">Codex 官方 Release</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Qwen Code v0.32.0 更新 Serve 技能加载与 Agent 团队界面</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-26</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">版本更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">Coding Agent</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Qwen Code 更新服务端会话与 Web Shell，加入 Agent Team 进度面板、SSH_LOCAL 工作树等功能。重要破坏性变更是 Serve 不再每轮复制 Skills，而从已安装路径运行，保留相对导入及权限发现。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>已有容器或 CI 若依赖技能复制行为，应检查安装路径和权限，尤其是相对资源加载。团队面板有助于观察任务归属和阻塞，但并不替代独立测试与代码审查。</p>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">适用场景：</strong>多 Agent 开发、远程工作树和服务端 Coding Agent 集成。</p>
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0">Qwen Code 官方 Release</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">03&nbsp;·&nbsp;Agent 开发技术与工程</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Hermes Agent 1.1.0 发布 Python 插件 SDK Beta</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-23</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">SDK</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">Agent 工程</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Nous Research 发布 Hermes Agent 1.1.0，新增 Python 插件 SDK Beta、离线 TestHost 与 FakeServices 测试能力，电脑操作支持批量规划步骤。旧 register(ctx) 插件仍可运行，但新插件推荐采用 SDK。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>插件测试可以与真实账户、网络和用户目录解耦，有利于验证工具权限及错误处理。SDK 仍处于 Beta，建议固定版本并覆盖异常路径；官方电脑操作耗时对照样本有限，不能直接推断生产收益。</p>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">适用场景：</strong>开发 Agent 工具、事件钩子和可离线测试的插件。</p>
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0">Hermes Agent 官方 Release</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Dify 1.21.1 增加 MCP 权限范围与 Coding Agent 集成</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-25</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">版本更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">MCP</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Dify 发布 1.21.1，新增连接 Claude Code 或 Codex 的 Beta 插件，MCP 客户端可配置工作区范围与读写权限。Graphon 0.10.0 写入新版暂停检查点，旧 worker 无法读取，升级顺序有明确要求。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>将 Agent 构建、测试与发布审批分离有利于减少误操作。自托管升级应先排空旧恢复 worker，再按官方顺序升级；同时验证只读 MCP 客户端无法执行写操作。</p>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">适用场景：</strong>企业工作流搭建、MCP 最小权限与可恢复长任务。</p>
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://github.com/langgenius/dify/releases/tag/1.21.1">Dify 官方 Release</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">04&nbsp;·&nbsp;前端开发与生态</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Vite 8.4.6 修复 HMR 与资源内联边界</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-24</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">版本更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">构建工具</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Vite 发布 8.4.6，修复页面连接时遗漏热更新、资源内联缓存策略、preview.allowedHosts 配置合并及 Windows CSS 路径处理等问题，并更新 Rolldown 相关依赖。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>对使用 Vite 的 React/Vue 项目尤其值得关注。建议验证开发服务器重连、相同资源不同内联策略、Windows 构建及预览配置，不因补丁版本而跳过回归。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://github.com/vitejs/vite/releases/tag/v8.4.6">Vite 官方 Release</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Biome CLI 2.6.12 扩充 JavaScript 与 CI 检查规则</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-22</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">版本更新</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">代码质量</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Biome 2.6.12 增加多项 nursery lint 规则，包括数组原地反转、重复逻辑操作数、过深嵌套调用和 GitHub Actions 名称检查等。部分规则依赖类型信息。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>前端团队可在独立分支试用新规则，先评估误报、兼容性和迁移成本。例如 toReversed 需要目标运行环境支持，不能机械替换；nursery 规则不宜未经评估就设为全仓阻断。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://github.com/biomejs/biome/releases/tag/@biomejs%2Fbiome@2.6.12">Biome 官方 Release</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:32px 12px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding:0;"><span style="font-size:26px;line-height:36px;font-weight:800;letter-spacing:.3px;color:#3662f4;" class="mail-accent">05&nbsp;·&nbsp;AI 产业与开发者生态</span></td></tr></table></td></tr>
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">OpenHands 宣布将加入 micro1 开源 Agent 团队</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-21</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">产业动态</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">开源生态</span></div>
+
+<div style="width:100%;font-size:0;line-height:0;text-align:left;margin:0 0 8px;">
+<div class="image-slot" style="display:inline-block;vertical-align:top;width:100%;max-width:420px;margin-right:8px;"><div style="padding:0 0 8px;"><a href="https://www.openhands.dev/assets/notion-blog/openhands-joins-micro1/cover.png" target="_blank" style="display:block;width:100%;text-decoration:none;"><img src="https://www.openhands.dev/assets/notion-blog/openhands-joins-micro1/cover.png" width="420" alt="OpenHands 与 micro1 合作公告配图" style="display:block;width:100%;max-width:420px;height:auto;border:0;margin:0;"></a></div></div>
+<div class="image-slot" style="display:inline-block;vertical-align:top;width:100%;max-width:420px;margin-right:8px;"><div style="padding:0 0 8px;"></div></div>
+</div>
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>OpenHands 官方宣布将加入 micro1，计划继续投入开源 Agent 平台并将企业产品与 Cortex 集成。团队还提出自愿共享数据换取免费 token 的计划，现有用户仍可使用自己的模型。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>开源 Agent 与训练数据业务结合可能改变成本及数据治理模式。该公告是未来计划，不能视为所有整合已经完成；企业应检查数据共享默认值、退出机制、模型选择和自托管能力。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://www.openhands.dev/blog/openhands-is-joining-micro1">OpenHands 官方公告</a></p>
+</td></tr></table>
+</td></tr>
+
+
+<tr><td class="pad" style="padding:4px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-bottom:1px solid #d9dde5;" class="mail-border"><tr><td class="story" style="padding:8px 0 20px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:4px 0 12px;"><tr>
+<td valign="top" style="padding:0 12px 0 0;overflow-wrap:anywhere;word-break:break-word;"><h2 style="margin:0;font-size:22px;line-height:33px;color:#171b24;" class="mail-ink">Cohere 与 Aleph Alpha 完成业务合并</h2></td>
+<td width="1" align="right" valign="top" nowrap style="width:1%;padding:3px 0 0;white-space:nowrap;"><div class="news-date mail-subtle" style="font-size:12px;line-height:20px;color:#79818f;">2026-12-23</div></td>
+</tr></table>
+<div class="news-tags" style="margin:0 0 8px;"><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">产业动态</span><span class="mail-tag" style="display:inline-block;margin:0 6px 4px 0;padding:2px 8px;background:transparent;border:1px solid #d9dde5;border-radius:3px;font-size:12px;line-height:20px;color:#424a57;">主权 AI</span></div>
+
+
+
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">摘要：</strong>Cohere 宣布在取得必要监管批准后完成与 Aleph Alpha 的业务合并，统一以 Cohere 品牌运营，计划继续投入云、VPC、本地及隔离环境等主权 AI 部署方案。</p>
+<p style="margin:0 0 14px;font-size:15px;line-height:26px;color:#424a57;" class="mail-muted"><strong style="color:#171b24;" class="mail-ink">影响与分析：</strong>对受监管行业，数据驻留、部署控制和供应商可替代性与模型能力同样重要。合并完成不意味着所有产品、接口和合同已统一，采购时应单独确认区域可用性、迁移政策及服务承诺。</p>
+
+
+
+
+<p style="margin:0;font-size:13px;line-height:21px;color:#424a57;" class="mail-muted"><strong>来源：</strong><a href="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination">Cohere 官方公告</a></p>
+</td></tr></table>
+</td></tr>
+
+<tr><td class="pad" style="padding:16px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="mail-summary" style="width:100%;border:1px solid #d9dde5;border-radius:4px;border-collapse:separate;border-spacing:0;"><tr><td class="summary-content mail-summary" style="padding:18px 20px;border-radius:4px;">
+<h2 style="margin:0 0 12px;font-size:18px;line-height:26px;font-weight:800;color:#171b24;" class="mail-ink">一句话总结</h2>
+<ul style="margin:0;padding:0;list-style-type:none;font-size:15px;line-height:26px;color:#424a57;"><li style="padding:0;">模型能力继续演进，真正决定 Agent 能否稳定落地的是可控运行、可验证工具、可维护的前端工程与数据边界。</li></ul>
+</td></tr></table>
+</td></tr>
+<tr><td class="pad" style="padding:16px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="mail-summary" style="width:100%;border:1px solid #d9dde5;border-radius:4px;border-collapse:separate;border-spacing:0;"><tr><td class="summary-content mail-summary" style="padding:18px 20px;border-radius:4px;">
+<h2 style="margin:0 0 12px;font-size:18px;line-height:26px;font-weight:800;color:#171b24;" class="mail-ink">本周动手验证</h2>
+<ul style="margin:0;padding-left:22px;list-style-type:disc;font-size:15px;line-height:26px;color:#424a57;" class="mail-ink">
+<li style="padding:0 0 12px;">选取同一 React 页面重构任务，分别使用新旧模型，在固定预算下记录单测通过率、视觉差异、人工修复次数和成本；四项数据齐全才形成选型结论。</li>
+<li style="padding:0 0 12px;">在测试环境使用 Hermes TestHost 模拟工具成功、拒绝和超时三类响应，验证无真实网络或密钥依赖；所有预期断言通过才允许接入。</li>
+<li style="padding:0;">在 Vite 项目升级补丁并启用 Biome 新规则的试验配置，复现 HMR 重连、资源内联和 Windows 路径场景，记录构建差异及 lint 误报；关键回归通过后再合并。</li>
+</ul>
+</td></tr></table>
+</td></tr>
+<tr><td class="pad" style="padding:16px 12px 0;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="mail-summary" style="width:100%;border:1px solid #d9dde5;border-radius:4px;border-collapse:separate;border-spacing:0;"><tr><td class="summary-content mail-summary" style="padding:18px 20px;border-radius:4px;">
+<h2 style="margin:0 0 12px;font-size:18px;line-height:26px;font-weight:800;color:#171b24;" class="mail-ink">团队行动建议</h2>
+<ul style="margin:0;padding-left:22px;list-style-type:disc;font-size:15px;line-height:26px;color:#424a57;" class="mail-ink">
+<li style="padding:0 0 12px;"><strong>模型评估：</strong>建议前端负责人建立固定样本、成本预算与验收标准，避免只根据厂商榜单更换默认模型。</li>
+<li style="padding:0 0 12px;"><strong>Agent 权限治理：</strong>建议平台负责人维护 MCP 读写权限矩阵、插件版本锁定及工作流升级回滚顺序。</li>
+<li style="padding:0;"><strong>供应商数据边界：</strong>建议安全与采购负责人检查模型许可证、数据共享政策及自托管退出方案。</li>
+</ul>
+</td></tr></table>
+</td></tr>
+<tr><td class="pad" style="padding:22px 12px 24px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:1px solid #d9dde5;padding-top:15px;font-size:11px;line-height:18px;color:#79818f;" class="mail-subtle mail-border">资讯干货 · 2026.12.21–12.27<br>本期依据官方公告、模型卡和版本发布记录整理；日期采用发布来源标注日期，厂商评测未作为独立验证结果。</td></tr></table></td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>
